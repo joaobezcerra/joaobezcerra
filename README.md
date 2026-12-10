@@ -1,5 +1,5 @@
 ### Curriculum Vitae
-[Resume in English](https://joaobezcerra.github.io/curriculum-vitae/cv-en.pdf) and [Currículo em Português](https://joaobezcerra.github.io/curriculum-vitae/cv.pdf)
+[English](https://joaobezcerra.github.io/curriculum-vitae/cv-en.pdf) and [Portuguese](https://joaobezcerra.github.io/curriculum-vitae/cv.pdf)
 
 ### About Me
 I build models that turn into pricing and production decisions. My work goes end to end: data ingestion and validation, statistical modeling, out-of-sample model selection and integration with the systems the business already runs. I care about statistical rigor, model governance and pipelines that keep working unattended.
