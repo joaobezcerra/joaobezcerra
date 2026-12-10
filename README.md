@@ -1,10 +1,3 @@
-<a href="https://joaobezcerra.github.io/curriculum-vitae/cv-en.pdf" title="Resume in English" target="_blank" rel="noopener noreferrer"><img alt="Resume in English" src="https://img.shields.io/badge/Resume-EN-47A141?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
-<a href="https://joaobezcerra.github.io/curriculum-vitae/cv.pdf" title="Currículo em Português" target="_blank" rel="noopener noreferrer"><img alt="Currículo em Português" src="https://img.shields.io/badge/Curr%C3%ADculo-PT-47A141?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
-<a href="https://linkedin.com/in/joaobezcerra" title="LinkedIn" target="_blank" rel="noopener noreferrer"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-joaobezcerra-0A66C2?style=for-the-badge"/></a>
-<a href="https://www.datascienceportfol.io/joaobezerra" title="Portfolio" target="_blank" rel="noopener noreferrer"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-datascienceportfol.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://orcid.org/0009-0007-9928-5120" title="ORCID" target="_blank" rel="noopener noreferrer"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--9928--5120-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
-<a href="mailto:joaobezerramb@gmail.com" title="Email" target="_blank" rel="noopener noreferrer"><img alt="Email" src="https://img.shields.io/badge/Email-joaobezerramb%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
 ### About Me
 I build models that turn into pricing and production decisions. My work goes end to end: data ingestion and validation, statistical modeling, out-of-sample model selection and integration with the systems the business already runs. I care about statistical rigor, model governance and pipelines that keep working unattended.
 
