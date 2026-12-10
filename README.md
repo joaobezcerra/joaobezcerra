@@ -17,26 +17,6 @@ I build models that turn into pricing and production decisions. My work goes end
 - Daily ERP load into Databricks feeding cost per arroba, price per cut and P&L per plant.
 - Dynamic system models on real slaughter data for capacity planning.
 
-### Experience
-| Role | Where | Period | Highlights |
-|---|---|---|---|
-| Data Science Researcher | LSNIA (FCT-UNESP), meatpacking R&D | Sep 2026 – present | Demand forecasting by plant and cut, Databricks ERP pipeline |
-| Data Science Researcher | LSNIA (FCT-UNESP), steel trading R&D | Mar 2026 – Sep 2026 | Linked 67% of revenue to an AI chatbot across 2.2k+ conversations; survival analysis and NLP for conversion |
-| Junior Data Scientist | Digital Supply Chain | Sep 2025 – Feb 2026 | Forecasting and pricing stack for 5 clients; model selection across 14 families; Double ML elasticity; price optimization under 11 constraint classes |
-| Software Developer | iBati | Feb 2025 – Aug 2025 | Vertex AI pipeline classifying damage in vehicle claim photos |
-
-### Featured Projects
-| Project | What it does |
-|---|---|
-| [TCC1](https://github.com/joaobezcerra/TCC1) | Undergraduate thesis: matrix formulation and reconciliation of hierarchical time series forecasts (bottom-up, top-down, OLS, MinT) |
-| [Statistical-Forecast](https://github.com/joaobezcerra/Statistical-Forecast) | Statistical sales forecasting system with advanced time series models for demand planning |
-| [License-Plate-Recognition](https://github.com/joaobezcerra/License-Plate-Recognition) | CNN for plate reading with 99.78% precision; INT8 quantization with TensorFlow Lite cut inference from 70.41 ms to 0.49 ms (143x) |
-| [Route-Optimization](https://github.com/joaobezcerra/Route-Optimization) | LSTM and Graph Neural Networks to predict travel times through the day and optimize routes |
-| [Demand-Supply](https://github.com/joaobezcerra/Demand-Supply) | Machine Learning model to predict transportation demand from historical data |
-| [Machine-Learning-Methods](https://github.com/joaobezcerra/Machine-Learning-Methods) | 6 core ML algorithms implemented from scratch with NumPy and Pandas, evaluated on public datasets |
-| [LLM](https://github.com/joaobezcerra/LLM) | Generative AI in software engineering: RAG, fine-tuning, tool calling, MCP, attention visualization |
-| [Chat-Retrieval](https://github.com/joaobezcerra/Chat-Retrieval) | Dual LSTM encoder for dialog response retrieval |
-
 ### Tech Stack
 | Area | Tools |
 |---|---|
@@ -65,13 +45,6 @@ Portuguese (native) · English (advanced) · Spanish (intermediate) · Japanese 
 
 ### Currently Learning
 Data Science and AI at the University of Tokyo's Matsuo-Iwasawa Lab (GCI World), AWS cloud computing at Escola da Nuvem, and hierarchical forecast reconciliation in my undergraduate thesis.
-
-### Contributions
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
-  <img src="profile-3d-contrib/profile-green.svg" alt="3D contribution graph" />
-</picture>
 
 ### WakaTime Coding Activity
 <a href="https://wakatime.com/@joaobezcerra" title="Data update every midnight"><img src="https://wakatime.com/badge/user/08e276c7-e836-41e6-bac8-ed132d6ef681.svg?style=for-the-badge" alt="Wakatime weekly coding activity Tracker" /></a>
