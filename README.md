@@ -10,7 +10,7 @@ I build models that turn into pricing and production decisions. My work goes end
 ### Tech Stack
 | Area | Tools |
 |---|---|
-| Languages | Python, SQL (Spark SQL), R, Java, C, TypeScript |
+| Programming Languages | Python, SQL (Spark SQL), R, Java, C, TypeScript |
 | Forecasting | ARIMA, SARIMAX, ETS, TBATS, Theta, Croston, Prophet, gradient boosting, backtesting, MAPE / WMAPE / RMSE |
 | Econometrics & Optimization | Own- and cross-price elasticity, log-log regression, Double ML, constrained optimization (SciPy), Optuna |
 | Statistics & ML | Survival analysis, logistic regression, NLP, anomaly detection (PyOD), CNN, LSTM |
@@ -30,7 +30,7 @@ I build models that turn into pricing and production decisions. My work goes end
 - Python for Data Science, IBM
 - 45th National Congress on Applied and Computational Mathematics (CNMAC 2026), SBMAC
 
-### Languages
+### Spoken Languages
 Portuguese (native), English (advanced), Spanish (intermediate), Japanese (basic) and Mandarin (basic, HSK 1)
 
 ### Currently Learning
