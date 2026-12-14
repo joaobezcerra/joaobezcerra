@@ -29,7 +29,6 @@ I build models that turn into pricing and production decisions. My work goes end
 - Data Engineering on AWS: Foundations, AWS
 - Customizing and Evaluating LLMs with SageMaker JumpStart, AWS
 - Azure Databricks and Spark SQL (Python), Udemy
-- CS50's Introduction to AI with Python, Harvard
 - Python for Data Science, IBM
 - 45th National Congress on Applied and Computational Mathematics (CNMAC 2026), SBMAC
 
